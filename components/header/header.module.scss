@@ -159,9 +159,16 @@ $animationMenuTimer: 0.1s;
 
           div {
             width: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
 
             .icone {
               width: 100%;
+            }
+
+            .logo_cv{
+              width: 90%;
             }
           }
         }
@@ -184,52 +191,6 @@ $animationMenuTimer: 0.1s;
           padding-left: 16px;
         }
       }
-    }
-  }
-}
-
-// =========================
-// 🧱 HEADER ADMIN
-// =========================
-.header_admin {
-  @extend .header;
-  background-color: v.$myWhite;
-  border-bottom: 10px solid v.$myOrange;
-  color: v.$myOrange;
-
-  .logo {
-    font-size: 2em;
-    font-weight: bold;
-    width: 100%;
-    text-align: start;
-
-    @media (max-width: v.$smallDevice) {
-      font-size: 1.8rem;
-    }
-
-    @media (max-width: v.$mobileDevice) {
-      font-size: 1.3rem;
-    }
-  }
-
-  .burger_icone .burger_line {
-    background-color: v.$myOrange;
-  }
-
-  button {
-    height: 60%;
-    width: 120px;
-    background-color: v.$myWhite;
-    border-radius: 10px;
-    color: v.$myOrange;
-  }
-
-  ul {
-    display: flex;
-    gap: 16px;
-
-    .icone {
-      color: v.$myOrange;
     }
   }
 }

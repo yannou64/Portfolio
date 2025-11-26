@@ -1,0 +1,22 @@
+@use "../../app/variables" as variables;
+
+.loginForm{
+    gap: 16px;
+    height: 350px;
+    border-radius: 16px;
+    background-color: rgba(variables.$myOrange, 0.85);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: solid black;
+
+    input {
+        width: 75%;
+    }
+}
+.btn{
+    background-color: variables.$myWhite;
+    color: variables.$myBlack;
+}

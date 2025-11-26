@@ -4,7 +4,7 @@ import style from "./style.module.scss";
 import { useState, useRef, FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import MyButton from "@/components/myButton/MyButton";
-import confirmEmail from "@/utils/confirmEmail";
+import {confirmEmail} from "@/utils/regex";
 
 export default function Contact() {
   const [emailContact, setEmailContact] = useState("");
