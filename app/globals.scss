@@ -1,5 +1,5 @@
 @use "./_variables.scss" as *;
-@import "tailwindcss";
+@use "tailwindcss";
 
 
 @font-face {
@@ -31,7 +31,10 @@ body {
   
 
   input {
-    padding-left: 8px;
+    width: 75%;
+    background-color: white;
+    border-radius: 8px;
+    padding: 8px;
   }
 
   textArea {
@@ -76,5 +79,12 @@ body {
     text-align: center;
     color: $myBlack;
     font-size: 1.3rem;
+  }
+
+  button {
+    color: $myWhite;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: $myOrange;
   }
 }

@@ -1,0 +1,17 @@
+@use "../../app/variables" as variables;
+
+.container_register {
+  height: calc(100vh - variables.$headerHeight);
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  background-color: variables.$myOrange;
+
+  .lien{
+    color: variables.$myWhite;
+  }
+
+}

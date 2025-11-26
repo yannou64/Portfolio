@@ -1,0 +1,24 @@
+@use "../../app/variables" as variables;
+
+.form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  background-color: variables.$myWhite;
+  border-radius: 30px;
+  height: 350px;
+  width: 300px;
+
+  .mdp_message {
+    font-size: 0.6rem;
+    width: 75%;
+  }
+
+  .error{
+    font-size: 0.6rem;
+    font-weight: bold;
+    color: variables.$myOrange;
+  }
+}

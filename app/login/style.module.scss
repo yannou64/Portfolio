@@ -1,0 +1,23 @@
+@use "../../app/variables" as variables;
+
+.container_login{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: calc(100vh - variables.$headerHeight);
+    padding: 40px;
+    gap: 1rem;
+
+    .message_error{
+        font-size: 0.5rem;
+        color: variables.$myWhite;
+        width: 75%;
+
+        &-hidden{
+            visibility: hidden;
+        }
+    }
+}
+
